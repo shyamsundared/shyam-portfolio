@@ -25,13 +25,13 @@ This writes the finished site to `out/`.
 
 ## Deploy to GitHub Pages
 
-1. Create a public repo named `shyamsundared.github.io` on GitHub.
-2. Push this project to its `main` branch.
+1. Create a public repo on GitHub (this one is `shyam-portfolio`).
+2. Push this project to its `main` or `master` branch.
 3. In the repo, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
 
-Every push to `main` then builds and deploys the site with `.github/workflows/deploy.yml`. It goes live at https://shyamsundared.github.io.
+Every push to `main` or `master` then builds and deploys the site with `.github/workflows/deploy.yml`. It goes live at https://shyamsundared.github.io/shyam-portfolio/.
 
-If you use a different repo name (for example `portfolio`), the site is served from `/portfolio/`. In that case add `basePath: "/portfolio"` to `next.config.ts`.
+The workflow reads the repo's Pages sub-path and passes it to the build as `PAGES_BASE_PATH`, so renaming the repo (or naming it `shyamsundared.github.io` to serve from the root) needs no code change.
 
 ## Deploy to Vercel or Netlify
 
