@@ -1,10 +1,15 @@
 # Shyam Sundar B · Portfolio
 
-Personal portfolio built with Next.js (App Router, TypeScript). It exports as a static site, so it can be hosted for free on GitHub Pages, Netlify or Vercel.
+Personal portfolio built on the [Magic UI portfolio template](https://github.com/magicuidesign/portfolio) (Next.js, Tailwind CSS, shadcn/ui, Magic UI; MIT licensed, see `LICENSE`). It exports as a static site, so it can be hosted for free on GitHub Pages, Netlify or Vercel.
 
 ## Edit the content
 
-All text (intro, internships, projects, education, skills) is in `lib/data.ts`. Styles are in `app/globals.css`.
+All text (intro, internships, education, skills, projects, contact links) is in `src/data/resume.tsx`.
+
+- **Photo:** put a square image at `public/me.png` and set `avatarUrl: "/me.png"`. Until then your initials are shown.
+- **Company or school logos:** put the image in `public/` and set that entry's `logoUrl`, e.g. `"/altair.png"`. Without one, initials are shown.
+- **Project screenshots or videos:** set a project's `image` or `video`. Without one, the card shows the project's `flow` steps.
+- **More social links (LinkedIn, X):** add them under `contact.social`; `navbar: true` puts them in the bottom bar.
 
 ## Run locally
 
