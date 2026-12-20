@@ -8,7 +8,7 @@ All text (intro, internships, education, skills, projects, contact links) is in 
 
 - **Photo:** put a square image at `public/me.png` and set `avatarUrl: "/me.png"`. Until then your initials are shown.
 - **Company or school logos:** put the image in `public/` and set that entry's `logoUrl`, e.g. `"/altair.png"`. Without one, initials are shown.
-- **Project screenshots or videos:** set a project's `image` or `video`. Without one, the card shows the project's `flow` steps.
+- **Project demos:** each card shows a 16:10 GIF from `public/demos/`, set with the project's `image`. Save a still with the same name (`tyox.gif` and `tyox.png`) for visitors who turn animations off. `imageAlt` describes the demo and `imageNote` adds a small label. Without an `image` or `video`, the card shows the project's `flow` steps.
 - **More social links (LinkedIn, X):** add them under `contact.social`; `navbar: true` puts them in the bottom bar.
 
 ## Run locally

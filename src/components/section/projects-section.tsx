@@ -46,6 +46,8 @@ export default function ProjectsSection() {
                                 flow={project.flow}
                                 tags={project.technologies}
                                 image={project.image}
+                                imageAlt={project.imageAlt}
+                                imageNote={project.imageNote}
                                 video={project.video}
                                 links={project.links}
                             />

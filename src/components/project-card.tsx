@@ -1,4 +1,3 @@
-/* eslint-disable @next/next/no-img-element */
 "use client";
 
 import { Badge } from "@/components/ui/badge";
@@ -8,20 +7,33 @@ import Link from "next/link";
 import { useState } from "react";
 import Markdown from "react-markdown";
 
+/**
+ * A screenshot or demo GIF. A GIF can't be paused, so visitors who prefer reduced motion
+ * get the still saved next to it (demo.gif -> demo.png).
+ */
 function ProjectImage({ src, alt }: { src: string; alt: string }) {
   const [imageError, setImageError] = useState(false);
 
   if (!src || imageError) {
-    return <div className="w-full h-48 bg-muted" />;
+    return <div className="w-full aspect-[16/10] bg-muted" />;
   }
 
   return (
-    <img
-      src={asset(src)}
-      alt={alt}
-      className="w-full h-48 object-cover"
-      onError={() => setImageError(true)}
-    />
+    <picture>
+      {src.endsWith(".gif") && (
+        <source
+          media="(prefers-reduced-motion: reduce)"
+          srcSet={asset(src.replace(/\.gif$/, ".png"))}
+        />
+      )}
+      <img
+        src={asset(src)}
+        alt={alt}
+        loading="lazy"
+        className="w-full aspect-[16/10] object-cover object-top border-b border-border"
+        onError={() => setImageError(true)}
+      />
+    </picture>
   );
 }
 
@@ -54,6 +66,10 @@ interface Props {
   tags: readonly string[];
   link?: string;
   image?: string;
+  /** Describes the image for screen readers. */
+  imageAlt?: string;
+  /** Short label over the image, e.g. to say that a recording is sped up. */
+  imageNote?: string;
   video?: string;
   links?: readonly {
     icon: React.ReactNode;
@@ -72,6 +88,8 @@ export function ProjectCard({
   tags,
   link,
   image,
+  imageAlt,
+  imageNote,
   video,
   links,
   className,
@@ -100,15 +118,20 @@ export function ProjectCard({
               className="w-full h-48 object-cover"
             />
           ) : image ? (
-            <ProjectImage src={image} alt={title} />
+            <ProjectImage src={image} alt={imageAlt || title} />
           ) : flow && flow.length > 0 ? (
             <FlowPanel steps={flow} />
           ) : (
             <div className="w-full h-48 bg-muted" />
           )}
         </Link>
+        {image && imageNote && (
+          <span className="absolute bottom-2 left-2 rounded-md bg-black/70 px-1.5 py-0.5 text-[10px] font-medium text-white">
+            {imageNote}
+          </span>
+        )}
         {links && links.length > 0 && (
-          <div className="absolute top-2 right-2 flex flex-wrap gap-2">
+          <div className="absolute bottom-2 right-2 flex flex-wrap gap-2">
             {links.map((link, idx) => (
               <Link
                 href={link.href}
