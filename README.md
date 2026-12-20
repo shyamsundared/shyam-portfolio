@@ -6,7 +6,8 @@ Personal portfolio built on the [Magic UI portfolio template](https://github.com
 
 All text (intro, internships, education, skills, projects, contact links) is in `src/data/resume.tsx`.
 
-- **Photo:** put a square image at `public/me.png` and set `avatarUrl: "/me.png"`. Until then your initials are shown.
+- **Photo:** replace `public/me.jpg` with another square image. If `avatarUrl` is empty, your initials are shown.
+- **Resume:** replace `public/resume.pdf`, and `public/resume-preview.webp` with an image of its first page.
 - **Company or school logos:** put the image in `public/` and set that entry's `logoUrl`, e.g. `"/altair.png"`. Without one, initials are shown.
 - **Project demos:** each card shows a 16:10 GIF from `public/demos/`, set with the project's `image`. Save a still with the same name (`tyox.gif` and `tyox.png`) for visitors who turn animations off. `imageAlt` describes the demo and `imageNote` adds a small label. Without an `image` or `video`, the card shows the project's `flow` steps.
 - **More social links (LinkedIn, X):** add them under `contact.social`; `navbar: true` puts them in the bottom bar.

@@ -1,6 +1,6 @@
 // All site content lives here. Edit this file to update the portfolio.
 import { Icons } from "@/components/icons";
-import { BriefcaseIcon, FolderGitIcon, HomeIcon } from "lucide-react";
+import { BriefcaseIcon, FileTextIcon, FolderGitIcon, HomeIcon } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { Typescript } from "@/components/ui/svgs/typescript";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
@@ -16,8 +16,10 @@ export const DATA = {
     "Full-stack developer building AI agents and LLM-powered products. IIT Madras graduate.",
   summary:
     "I graduated from [IIT Madras](#education) with a Dual Degree in Engineering Design (2025). I build AI agents and LLM-powered features into full-stack products, from tool-calling loops, sandboxed code execution and semantic search in the backend to the React interfaces people use, on Node.js, TypeScript and PostgreSQL.",
-  // Put a photo at public/me.png and set this to "/me.png" to replace the initials.
-  avatarUrl: "",
+  // Square photo in /public. Leave empty to show the initials instead.
+  avatarUrl: "/me.jpg",
+  // To update the resume, replace public/resume.pdf and its first-page image, public/resume-preview.webp.
+  resume: { pdf: "/resume.pdf", preview: "/resume-preview.webp", fileName: "Shyam_Sundar_B_Resume.pdf" },
   skills: [
     { name: "TypeScript", icon: Typescript },
     { name: "JavaScript" },
@@ -43,6 +45,7 @@ export const DATA = {
     { href: "#hero", icon: HomeIcon, label: "Home" },
     { href: "#work", icon: BriefcaseIcon, label: "Experience" },
     { href: "#projects", icon: FolderGitIcon, label: "Projects" },
+    { href: "#resume", icon: FileTextIcon, label: "Resume" },
   ],
   contact: {
     email: "shyamsundar2797@gmail.com",
