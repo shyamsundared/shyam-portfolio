@@ -128,26 +128,6 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Scribble",
-      tagline: "Multiplayer draw-and-guess at scale",
-      href: "https://github.com/shyamsundared/scribble.io",
-      flow: ["Any node", "Pub/sub", "Streams replay", "Leader lease", "AI guesser"],
-      description:
-        "Stateless WebSocket servers behind nginx share all state through Redis: pub/sub fans out room events, Streams replay the canvas for late joiners, and a leader lease runs each room's timers exactly once. A Claude vision player guesses alongside humans. Handles 300 sockets at about 7,300 draw messages a second, 16 ms p99.",
-      technologies: ["React", "Bun", "WebSockets", "Redis", "Lua", "Claude API", "nginx"],
-      links: [
-        {
-          type: "Source",
-          href: "https://github.com/shyamsundared/scribble.io",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/demos/scribble.gif",
-      imageAlt: "Scribble demo: one player draws a house while two others guess it in the chat",
-      imageNote: "",
-      video: "",
-    },
-    {
       title: "Brainly",
       tagline: "Second brain with semantic search",
       href: "https://github.com/shyamsundared/second-brain",
@@ -164,6 +144,26 @@ export const DATA = {
       ],
       image: "/demos/brainly.gif",
       imageAlt: "Brainly demo: a link is saved and indexed, then a search by meaning finds the matching moment in a video",
+      imageNote: "",
+      video: "",
+    },
+    {
+      title: "Scribble",
+      tagline: "Multiplayer draw-and-guess at scale",
+      href: "https://github.com/shyamsundared/scribble.io",
+      flow: ["Any node", "Pub/sub", "Streams replay", "Leader lease", "AI guesser"],
+      description:
+        "Stateless WebSocket servers behind nginx share all state through Redis: pub/sub fans out room events, Streams replay the canvas for late joiners, and a leader lease runs each room's timers exactly once. A Claude vision player guesses alongside humans. Handles 300 sockets at about 7,300 draw messages a second, 16 ms p99.",
+      technologies: ["React", "Bun", "WebSockets", "Redis", "Lua", "Claude API", "nginx"],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/shyamsundared/scribble.io",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/demos/scribble.gif",
+      imageAlt: "Scribble demo: one player draws a house while two others guess it in the chat",
       imageNote: "",
       video: "",
     },
