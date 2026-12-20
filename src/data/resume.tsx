@@ -15,7 +15,7 @@ export const DATA = {
   description:
     "Full-stack developer building AI agents and LLM-powered products. IIT Madras graduate.",
   summary:
-    "I graduated from [IIT Madras](#education) with a Dual Degree in Engineering Design (2025). I build AI agents and LLM-powered features into full-stack products, from tool-calling loops, sandboxed code execution and semantic search in the backend to the React interfaces people use, on Node.js, TypeScript and PostgreSQL. Most recently I [worked on conversational AI at Corestrat](#work).",
+    "I graduated from [IIT Madras](#education) with a Dual Degree in Engineering Design (2025). I build AI agents and LLM-powered features into full-stack products, from tool-calling loops, sandboxed code execution and semantic search in the backend to the React interfaces people use, on Node.js, TypeScript and PostgreSQL.",
   // Put a photo at public/me.png and set this to "/me.png" to replace the initials.
   avatarUrl: "",
   skills: [
